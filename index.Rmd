@@ -12,4 +12,24 @@ output:
 ## Project thoughts
 
 I am interested in exploring data related to...
-education policy .
+education policy 
+
+## Research Question
+How does a students annual funding affect their test score performance
+
+## Hypothesis 
+My hypothesis is that students with a lower annual funding will also have a lower test score outcome. The reasoning for my hypothesis stems from the idea that the more money we pour into students, through increasing teacher salary, school maintenance, additional staffing and resources the more students will be equipped to adequately learn and prepare for test scores. 
+
+## What is the Explanatory Variable 
+The explanatory variable in this study is the annual funding per student, it is measured in U.S dollars annually. The variation is from 5k to 25k across 1,000 schools
+
+## What is the Outcome Variable 
+The outcome variable is the test score performance, measured by percentage with a range from 40 to 100 
+
+## Loaded Data
+```{r}
+library(tidyverse)
+data <- read_csv("data/education_inequality_data.csv")
+```
+
+
